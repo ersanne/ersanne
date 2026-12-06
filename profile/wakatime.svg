@@ -124,7 +124,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="216.96899999999997"
+            width="239.847"
             height="8"
             fill="#083fa1"
           />
@@ -132,9 +132,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="216.96899999999997"
+            x="239.847"
             y="0"
-            width="157.5885"
+            width="142.011"
             height="8"
             fill="#00ADD8"
           />
@@ -142,9 +142,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="374.5575"
+            x="381.858"
             y="0"
-            width="41.66400000000001"
+            width="37.5255"
             height="8"
             fill="#cb171e"
           />
@@ -152,9 +152,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="416.2215"
+            x="419.3835"
             y="0"
-            width="28.272"
+            width="25.435499999999998"
             height="8"
             fill="#292929"
           />
@@ -162,9 +162,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="444.4935"
+            x="444.819"
             y="0"
-            width="12.09"
+            width="11.997"
             height="8"
             fill="#9c4221"
           />
@@ -172,9 +172,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="456.58349999999996"
+            x="456.81600000000003"
             y="0"
-            width="9.9975"
+            width="8.974499999999999"
             height="8"
             fill="#141414"
           />
@@ -183,7 +183,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 6 hrs 11 mins
+        Markdown - 7 hrs 36 mins
       </text>
     </g>
   
@@ -211,7 +211,7 @@
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#9c4221" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TOML - 20 mins
+        TOML - 22 mins
       </text>
     </g>
   
