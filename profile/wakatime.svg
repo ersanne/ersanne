@@ -124,7 +124,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="187.30200000000002"
+            width="186.27900000000002"
             height="8"
             fill="#083fa1"
           />
@@ -132,9 +132,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="187.30200000000002"
+            x="186.27900000000002"
             y="0"
-            width="129.084"
+            width="129.40949999999998"
             height="8"
             fill="#00ADD8"
           />
@@ -142,9 +142,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="316.386"
+            x="315.6885"
             y="0"
-            width="58.404"
+            width="58.59"
             height="8"
             fill="#3178c6"
           />
@@ -152,9 +152,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="374.79"
+            x="374.2785"
             y="0"
-            width="41.571"
+            width="41.7105"
             height="8"
             fill="#9c4221"
           />
@@ -162,9 +162,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="416.361"
+            x="415.98900000000003"
             y="0"
-            width="27.9"
+            width="27.9465"
             height="8"
             fill="#858585"
           />
@@ -172,9 +172,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="444.26099999999997"
+            x="443.93550000000005"
             y="0"
-            width="21.669"
+            width="21.715500000000002"
             height="8"
             fill="#cb171e"
           />
@@ -183,7 +183,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 4 hrs 38 mins
+        Markdown - 4 hrs 36 mins
       </text>
     </g>
   
